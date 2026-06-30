@@ -9,5 +9,5 @@ export const env = {
 
     CHAT_MODEL: process.env.CHAT_MODEL!,
 
-    EMBEDDING_MODEL: process.env.EMBEDDING_MODEL!
+    EMBEDDING_MODEL: process.env.EMBEDDING_MODEL!,
 };

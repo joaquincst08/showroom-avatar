@@ -1,4 +1,4 @@
-import { DocumentExplorer } from "../services/document/DocumentExplorer";
+import { DocumentExplorer } from "../services/ingestion/DocumentExplorer";
 
 const explorer = new DocumentExplorer();
 

@@ -6,19 +6,27 @@
     "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
     "build": "tsc",
     "start": "node dist/server.js",
-    "explorer": "ts-node src/scripts/testExplorer.ts"
+    "explorer": "ts-node src/scripts/testExplorer.ts",
+    "pdf": "ts-node src/scripts/testPdf.ts",
+    "chunk": "ts-node src/scripts/testChunker.ts",
+    "embedding": "ts-node src/scripts/testEmbedding.ts",
+    "index": "ts-node src/scripts/indexDocs.ts",
+    "reset_collection": "ts-node src/scripts/resetCollection.ts",
+    "chat": "ts-node src/scripts/testChat.ts"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "description": "",
   "dependencies": {
+    "axios": "^1.18.1",
     "chromadb": "^3.4.3",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "ollama": "^0.6.3",
-    "pdf-parse": "^2.4.5"
+    "pdf-parse": "^2.4.5",
+    "pdfjs-dist": "^5.6.205"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
