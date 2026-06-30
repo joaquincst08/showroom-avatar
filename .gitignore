@@ -1,0 +1,8 @@
+node_modules/
+utils.txt
+.env
+dist/
+src/csv/procesados
+src/vuelta
+todo.txt
+docs/
