@@ -10,8 +10,8 @@
     "pdf": "ts-node src/scripts/testPdf.ts",
     "chunk": "ts-node src/scripts/testChunker.ts",
     "embedding": "ts-node src/scripts/testEmbedding.ts",
-    "index": "ts-node src/scripts/indexDocs.ts",
-    "reset_collection": "ts-node src/scripts/resetCollection.ts",
+    "i": "ts-node src/scripts/indexDocs.ts",
+    "r": "ts-node src/scripts/resetCollection.ts",
     "chat": "ts-node src/scripts/testChat.ts"
   },
   "keywords": [],
