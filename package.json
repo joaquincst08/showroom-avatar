@@ -12,6 +12,7 @@
     "embedding": "ts-node src/scripts/testEmbedding.ts",
     "i": "ts-node src/scripts/indexDocs.ts",
     "r": "ts-node src/scripts/resetCollection.ts",
+    "c": "ts-node src/scripts/checkChunks.ts",
     "chat": "ts-node src/scripts/testChat.ts"
   },
   "keywords": [],
