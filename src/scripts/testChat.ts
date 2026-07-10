@@ -31,15 +31,11 @@ const preguntas = {
 }
 
 async function run() {
-
     const chat = new ChatService();
-
     const indicePregunta = 16;
-
     const answer = await chat.ask(
         preguntas[indicePregunta]
     );
-
     console.log(`Pregunta: ${preguntas[indicePregunta]}`);
     console.log(`Respuesta IA: ${answer}`);
 }
